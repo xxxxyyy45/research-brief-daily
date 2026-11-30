@@ -2799,6 +2799,96 @@
       "published": "2026-11-27",
       "brief_date": "2026-11-28",
       "sent_at": "2026-11-28T15:04:36+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/1/010707",
+      "title": "Chiral Topological Superconductivity in Periodically Driven Altermagnet/Superconductor Heterostructures",
+      "doi": "10.1088/0256-307x/44/1/010707",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-11-30",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/1/010705",
+      "title": "Interfacial Engineering of Janus Multiferroic InCrSe <sub>3</sub> -Based Tunnel Junctions for Giant Tunneling Electroresistance, Magnetoresistance, and Multistate Transport",
+      "doi": "10.1088/0256-307x/44/1/010705",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-11-30",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1103/hgxd-m9p8",
+      "title": "Canonical strong coupling spin wave expansion of Kondo lattice magnets. II. Itinerant ferromagnets and topological magnon bands",
+      "doi": "10.1103/hgxd-m9p8",
+      "venue": "Physical Review Research",
+      "published": "2026-11-29",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1103/wq18-z9l2",
+      "title": "Canonical strong coupling spin wave expansion of Kondo lattice magnets. I. Effective Hamiltonian via canonical transformation",
+      "doi": "10.1103/wq18-z9l2",
+      "venue": "Physical Review Research",
+      "published": "2026-11-29",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1002/adma.75791",
+      "title": "Field‐Programmable Multichannel Magnetoacoustic RF Routing via Multimode Magnon–Phonon Coupling for Full‐Duplex Radio Front‐Ends",
+      "doi": "10.1002/adma.75791",
+      "venue": "Advanced Materials",
+      "published": "2026-11-29",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1103/8c35-lrx8",
+      "title": "Polarization Rotation-Driven Spin-Topological Transition in Ferroelectric Bismuth Monolayer",
+      "doi": "10.1103/8c35-lrx8",
+      "venue": "Physical Review Letters",
+      "published": "2026-11-30",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1002/adma.75868",
+      "title": "Charge and Spin Photogalvanic Effects in the <i>p</i> ‐Wave Magnet NiI <sub>2</sub>",
+      "doi": "10.1002/adma.75868",
+      "venue": "Advanced Materials",
+      "published": "2026-11-30",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c12212",
+      "title": "ScAlN/GaN Ferroelectric Capacitors with High Read Current and Large ON/OFF Ratio for High-Temperature In-Memory Computing",
+      "doi": "10.1021/acsnano.6c12212",
+      "venue": "ACS Nano",
+      "published": "2026-11-30",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1002/adma.75881",
+      "title": "Critical Bottlenecks in Ferroelectric Neuromorphic Integration",
+      "doi": "10.1002/adma.75881",
+      "venue": "Advanced Materials",
+      "published": "2026-11-30",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
+    },
+    {
+      "id": "doi:10.1002/adma.75902",
+      "title": "Reconfigurable Ferroelectric Van der Waals Heterostructure for Noise‐Robust Neuromorphic Motion Inference",
+      "doi": "10.1002/adma.75902",
+      "venue": "Advanced Materials",
+      "published": "2026-11-30",
+      "brief_date": "2026-11-30",
+      "sent_at": "2026-11-30T18:25:32+00:00"
     }
   ]
 }
