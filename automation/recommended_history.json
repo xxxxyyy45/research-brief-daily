@@ -2925,6 +2925,69 @@
       "published": "2026-11-30",
       "brief_date": "2026-12-01",
       "sent_at": "2026-12-01T08:47:30+00:00"
+    },
+    {
+      "id": "doi:10.1103/v8g8-rr3d",
+      "title": "Field-free diode effects in a one-dimensional superconductor: A complex interplay between Fulde-Ferrell pairing and altermagnetism",
+      "doi": "10.1103/v8g8-rr3d",
+      "venue": "Physical Review B",
+      "published": "2026-12-01",
+      "brief_date": "2026-12-03",
+      "sent_at": "2026-12-03T07:52:56+00:00"
+    },
+    {
+      "id": "title:spinorbitinducedmagnetismandcrystalsymmetrydesignofanomaloushalleffectinaltermagnets",
+      "title": "Spin-orbit-induced magnetism and crystal-symmetry design of anomalous Hall effect in altermagnets",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-02",
+      "brief_date": "2026-12-03",
+      "sent_at": "2026-12-03T07:52:56+00:00"
+    },
+    {
+      "id": "doi:10.1103/68t8-y995",
+      "title": "Quantum-to-classical spin transport crossover in a heavy metal thin film induced by an interfacial exchange field",
+      "doi": "10.1103/68t8-y995",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-02",
+      "brief_date": "2026-12-03",
+      "sent_at": "2026-12-03T07:52:56+00:00"
+    },
+    {
+      "id": "doi:10.1103/kx6d-mj65",
+      "title": "Sliding-ferroelectric-enhanced anisotropy and sliding-induced magnetic-phase switching in multiferroic ${\\mathrm{FeCl}}_{2}$",
+      "doi": "10.1103/kx6d-mj65",
+      "venue": "Physical Review B",
+      "published": "2026-12-01",
+      "brief_date": "2026-12-03",
+      "sent_at": "2026-12-03T07:52:56+00:00"
+    },
+    {
+      "id": "doi:10.1103/wpbk-514c",
+      "title": "Ferron Hall effect: Transverse accumulation of polarization driven by thermal gradients in ferroelectrics",
+      "doi": "10.1103/wpbk-514c",
+      "venue": "Physical Review Letters",
+      "published": "2026-12-01",
+      "brief_date": "2026-12-03",
+      "sent_at": "2026-12-03T07:52:56+00:00"
+    },
+    {
+      "id": "doi:10.1103/xw63-jvtv",
+      "title": "Semiclassical picture of the Heisenberg spin glass in two dimensions",
+      "doi": "10.1103/xw63-jvtv",
+      "venue": "Physical Review B",
+      "published": "2026-12-01",
+      "brief_date": "2026-12-03",
+      "sent_at": "2026-12-03T07:52:56+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.nanolett.6c04708",
+      "title": "Polarization-Programmed ScAlN Gates Enable High-Performance Enhancement-Mode GaN HEMTs",
+      "doi": "10.1021/acs.nanolett.6c04708",
+      "venue": "Nano Letters",
+      "published": "2026-12-02",
+      "brief_date": "2026-12-03",
+      "sent_at": "2026-12-03T07:52:56+00:00"
     }
   ]
 }
