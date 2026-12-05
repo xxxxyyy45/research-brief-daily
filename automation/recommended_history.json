@@ -3159,6 +3159,69 @@
       "published": "2026-12-03",
       "brief_date": "2026-12-04",
       "sent_at": "2026-12-04T15:35:55+00:00"
+    },
+    {
+      "id": "doi:10.1080/14686996.2026.2762642",
+      "title": "Unconventional magnetic field response of X-ray magnetic circular dichroism in α-Fe 2 O 3",
+      "doi": "10.1080/14686996.2026.2762642",
+      "venue": "Science and Technology of Advanced Materials",
+      "published": "2026-12-04",
+      "brief_date": "2026-12-05",
+      "sent_at": "2026-12-05T15:14:59+00:00"
+    },
+    {
+      "id": "doi:10.1126/sciadv.aei5386",
+      "title": "Giant spontaneous Kerr effect and its self-doping dependence in altermagnetic MnTe",
+      "doi": "10.1126/sciadv.aei5386",
+      "venue": "Science Advances",
+      "published": "2026-12-04",
+      "brief_date": "2026-12-05",
+      "sent_at": "2026-12-05T15:14:59+00:00"
+    },
+    {
+      "id": "doi:10.1038/s41467-026-80147-x",
+      "title": "Ferroelectric interlayer excitons with spatially programmable dipoles in bilayer WSe2",
+      "doi": "10.1038/s41467-026-80147-x",
+      "venue": "Nature Communications",
+      "published": "2026-12-04",
+      "brief_date": "2026-12-05",
+      "sent_at": "2026-12-05T15:14:59+00:00"
+    },
+    {
+      "id": "doi:10.1103/h467-brz2",
+      "title": "Defect-dictated size invariance of ferrimagnetic skyrmions in Pt/Co/Tb multilayers",
+      "doi": "10.1103/h467-brz2",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-04",
+      "brief_date": "2026-12-05",
+      "sent_at": "2026-12-05T15:14:59+00:00"
+    },
+    {
+      "id": "doi:10.1103/rf5w-4zgq",
+      "title": "Room temperature magnetic compensation in ${\\mathrm{Mn}}_{4−x}{\\mathrm{Zn}}_{x}\\mathrm{N}$ epitaxial ferrimagnets: Zn preferential site and magnetic properties",
+      "doi": "10.1103/rf5w-4zgq",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-04",
+      "brief_date": "2026-12-05",
+      "sent_at": "2026-12-05T15:14:59+00:00"
+    },
+    {
+      "id": "doi:10.1103/1bwq-hlfm",
+      "title": "Twisted multilayer moire water waves topologically robust to disorder",
+      "doi": "10.1103/1bwq-hlfm",
+      "venue": "Physical Review Research",
+      "published": "2026-12-04",
+      "brief_date": "2026-12-05",
+      "sent_at": "2026-12-05T15:14:59+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.nanolett.6c03888",
+      "title": "Atomic-Scale Interfacial Displacement in AlScN/AlN Heterostructures",
+      "doi": "10.1021/acs.nanolett.6c03888",
+      "venue": "Nano Letters",
+      "published": "2026-12-04",
+      "brief_date": "2026-12-05",
+      "sent_at": "2026-12-05T15:14:59+00:00"
     }
   ]
 }
