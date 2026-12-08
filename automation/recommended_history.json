@@ -3267,6 +3267,141 @@
       "published": "2026-12-07",
       "brief_date": "2026-12-07",
       "sent_at": "2026-12-07T18:30:22+00:00"
+    },
+    {
+      "id": "doi:10.1103/lgnk-8qzv",
+      "title": "Tunneling magnetoresistance effect in an altermagnet/insulator/ferromagnet junction",
+      "doi": "10.1103/lgnk-8qzv",
+      "venue": "Physical Review B",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.nanolett.6c05423",
+      "title": "Twin-Boundary-Induced Nonrelativistic Spin Splitting",
+      "doi": "10.1021/acs.nanolett.6c05423",
+      "venue": "Nano Letters",
+      "published": "2026-12-08",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/2/020701",
+      "title": "Altermagnetic Memcapacitors",
+      "doi": "10.1088/0256-307x/44/2/020701",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/pvpy-fv2w",
+      "title": "Half-integer quantum anomalous Hall effect in ${\\mathrm{MnBi}}_{2}{\\mathrm{Te}}_{4}$ via nonmagnetic extension",
+      "doi": "10.1103/pvpy-fv2w",
+      "venue": "Physical Review B",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/f95c-k6qx",
+      "title": "Continuous regularization of discrete disclination defects in magnetic skyrmion lattices by quasiparticle-like deformation",
+      "doi": "10.1103/f95c-k6qx",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/26st-jksd",
+      "title": "Disentangling isotropic and anisotropic exchange-driven mode-selective effective spin-phonon coupling in ${\\mathrm{La}}_{1−x}{\\mathrm{Pr}}_{x}{\\mathrm{CrO}}_{3}$ $(x=0, 0.25, 0.50 0.75, \\text{and} 1)$",
+      "doi": "10.1103/26st-jksd",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/bpdl-4qxq",
+      "title": "Catalytic underlayer induced hydrogen modulation of magnetization compensation temperature in ferrimagnet",
+      "doi": "10.1103/bpdl-4qxq",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/2lf4-rp3s",
+      "title": "Guided spin wave in monolayer CrSBr: Localization and spin-orbit coupling from dipolar field",
+      "doi": "10.1103/2lf4-rp3s",
+      "venue": "Physical Review B",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/15sd-ftlf",
+      "title": "Broadband magnonic spectrometers with local electrical outputs",
+      "doi": "10.1103/15sd-ftlf",
+      "venue": "Physical Review Applied",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/ryfm-yr5m",
+      "title": "Field-selected seven-site topological magnons in a classical frustrated triangular-lattice $K\\text{−}\\mathrm{Γ}\\text{−}{\\mathrm{Γ}}^{′}$ magnet",
+      "doi": "10.1103/ryfm-yr5m",
+      "venue": "Physical Review B",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/yqq2-jgff",
+      "title": "Impact of Hubbard $U$ on the structural, magnetic, and ferroelectric properties of ${\\mathrm{Eu}}_{2}{\\mathrm{GeS}}_{4}$ and ${\\mathrm{Eu}}_{2}{\\mathrm{GeSe}}_{4}$",
+      "doi": "10.1103/yqq2-jgff",
+      "venue": "Physical Review B",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1038/s41467-026-80577-7",
+      "title": "Ferroelectric transistor and dipole-valve based on atomically thin α-In2Se3",
+      "doi": "10.1038/s41467-026-80577-7",
+      "venue": "Nature Communications",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1038/s41565-026-02354-3",
+      "title": "Engineering grain boundary commensurability for ferroelectric stabilization in hafnia-based films",
+      "doi": "10.1038/s41565-026-02354-3",
+      "venue": "Nature Nanotechnology",
+      "published": "2026-12-08",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1103/vlsf-nbfv",
+      "title": "Colossal multicaloric effect in the molecular ferroelectric trimethylamine chloroborane",
+      "doi": "10.1103/vlsf-nbfv",
+      "venue": "Physical Review B",
+      "published": "2026-12-07",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c11116",
+      "title": "Hybrid Electrical and Optical Programming of 2D MoS2 FeFET Synaptic Device for High-Precision Neuromorphic Computing",
+      "doi": "10.1021/acsnano.6c11116",
+      "venue": "ACS Nano",
+      "published": "2026-12-08",
+      "brief_date": "2026-12-08",
+      "sent_at": "2026-12-08T18:43:19+00:00"
     }
   ]
 }
