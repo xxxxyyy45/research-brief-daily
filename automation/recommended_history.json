@@ -3735,6 +3735,159 @@
       "published": "2026-12-14",
       "brief_date": "2026-12-16",
       "sent_at": "2026-12-16T16:47:14+00:00"
+    },
+    {
+      "id": "doi:10.1103/55d5-8w86",
+      "title": "Edge and corner states in distorted square-lattice altermagnets",
+      "doi": "10.1103/55d5-8w86",
+      "venue": "Physical Review B",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1103/6d9m-yw25",
+      "title": "Coulomb blockade crossover in size-tailored ultrathin CrSb islands",
+      "doi": "10.1103/6d9m-yw25",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1103/z1nw-fs2b",
+      "title": "Erratum: Unconventional superconductivity of an altermagnetic metal: Polarized BCS and inhomogeneous FFLO states [Phys. Rev. B 112 , 184501 (2025)]",
+      "doi": "10.1103/z1nw-fs2b",
+      "venue": "Physical Review B",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11382-x",
+      "title": "Evidence for quadruple spin-texture locking in a 2D d -wave altermagnet",
+      "doi": "10.1038/s41586-026-11382-x",
+      "venue": "Nature",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1103/s93w-y8sc",
+      "title": "Chern number reversal and emergent superconductivity in rhombohedral graphene induced by in-plane magnetic fields",
+      "doi": "10.1103/s93w-y8sc",
+      "venue": "Physical Review X",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1103/ywdh-pg66",
+      "title": "Controlling valley polarization and transport properties of monolayer and bilayer ${\\mathrm{Co}}_{2}{\\mathrm{CF}}_{2}$ by applied electric field: Symmetry analysis and first principles calculations",
+      "doi": "10.1103/ywdh-pg66",
+      "venue": "Physical Review B",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1038/s41467-026-80134-2",
+      "title": "Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet",
+      "doi": "10.1038/s41467-026-80134-2",
+      "venue": "Nature Communications",
+      "published": "2026-12-17",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1103/ds73-9f9n",
+      "title": "Nonreciprocal phonon propagation via spatially asymmetric magnon-phonon coupling",
+      "doi": "10.1103/ds73-9f9n",
+      "venue": "Physical Review Applied",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c13630",
+      "title": "Field-Tunable Thermal Spin Transport in the van der Waals Antiferromagnetic Semiconductor CrSBr",
+      "doi": "10.1021/acsnano.6c13630",
+      "venue": "ACS Nano",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/1/010708",
+      "title": "Tunable Ultrastrong Magnon-Magnon Coupling and Potential Squeezed States in a Triaxial Van der Waals Antiferromagnet",
+      "doi": "10.1088/0256-307x/44/1/010708",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-12-15",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/2/020707",
+      "title": "Orbital-Selective Activation of Band Hybridization and Electron-Magnon Coupling in the van der Waals Antiferromagnet Fe <sub>0.33</sub> NbSe <sub>2</sub>",
+      "doi": "10.1088/0256-307x/44/2/020707",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-12-15",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/2/020710",
+      "title": "Colossal Spin-Lattice-Charge Coupling in Noncollinear Ferrimagnetic NbMnX <sub>2</sub> ( <i>X</i> =S, Se, Te) Monolayers",
+      "doi": "10.1088/0256-307x/44/2/020710",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-12-17",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "title:activatinghiddenoddparitymagnonswithcoherentphonons",
+      "title": "Activating Hidden Odd-Parity Magnons with Coherent Phonons",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1038/s41467-026-80885-y",
+      "title": "Alloy-engineered 2D untwisted moiré ferroelectrics",
+      "doi": "10.1038/s41467-026-80885-y",
+      "venue": "Nature Communications",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1038/s41566-026-02071-2",
+      "title": "Non-reciprocal quantum photon-pair source with chiral ferroelectric nematics",
+      "doi": "10.1038/s41566-026-02071-2",
+      "venue": "Nature Photonics",
+      "published": "2026-12-16",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.nanolett.6c04688",
+      "title": "Symmetry Criterion for Stacking-Enabled Ferroelectric Metals in Trilayers",
+      "doi": "10.1021/acs.nanolett.6c04688",
+      "venue": "Nano Letters",
+      "published": "2026-12-17",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
+    },
+    {
+      "id": "doi:10.1002/adma.76121",
+      "title": "Highly Pure Ferroelectric Orthorhombic Phase through Strain Engineering in Hf <sub>0.5</sub> Zr <sub>0.5</sub> O <sub>2</sub> Thin Films With Low‐Power Switching",
+      "doi": "10.1002/adma.76121",
+      "venue": "Advanced Materials",
+      "published": "2026-12-17",
+      "brief_date": "2026-12-17",
+      "sent_at": "2026-12-17T12:27:55+00:00"
     }
   ]
 }
