@@ -4086,6 +4086,33 @@
       "published": "2026-12-21",
       "brief_date": "2026-12-21",
       "sent_at": "2026-12-21T14:20:44+00:00"
+    },
+    {
+      "id": "title:planarchiraldwavealtermagnetism",
+      "title": "Planar-Chiral $d$-Wave Altermagnetism",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-21",
+      "brief_date": "2026-12-22",
+      "sent_at": "2026-12-22T13:36:35+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/2/020712",
+      "title": "Quantum spin decoherence theory of magnetoresistance in mesoscopic ferromagnets and its applications",
+      "doi": "10.1088/0256-307x/44/2/020712",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-12-22",
+      "brief_date": "2026-12-22",
+      "sent_at": "2026-12-22T13:36:35+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.nanolett.6c02231",
+      "title": "Templating Nanoscale Defect Arrays in Twisted Hexagonal Boron Nitride Using Ferroelectric Moiré Domain Walls",
+      "doi": "10.1021/acs.nanolett.6c02231",
+      "venue": "Nano Letters",
+      "published": "2026-12-21",
+      "brief_date": "2026-12-22",
+      "sent_at": "2026-12-22T13:36:35+00:00"
     }
   ]
 }
