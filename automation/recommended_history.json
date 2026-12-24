@@ -4167,6 +4167,96 @@
       "published": "2026-12-22",
       "brief_date": "2026-12-23",
       "sent_at": "2026-12-23T13:14:21+00:00"
+    },
+    {
+      "id": "doi:10.1103/wnvg-k9sn",
+      "title": "Phonon-programmable hidden unconventional magnetism in two dimensional spin degenerate antiferromagnets",
+      "doi": "10.1103/wnvg-k9sn",
+      "venue": "Physical Review Letters",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "doi:10.1103/bx5w-wxtx",
+      "title": "Electron tunneling in altermagnetic RuO 2 (110) / MgO / CoFeB junctions",
+      "doi": "10.1103/bx5w-wxtx",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "title:nonlinearcompetitionbetweenferromagneticandaltermagneticordersinitinerantmultiorbitalsystems",
+      "title": "Nonlinear Competition between Ferromagnetic and Altermagnetic orders in Itinerant Multiorbital Systems",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "doi:10.1103/y1tt-xwmm",
+      "title": "Curvature-controlled topological magnon phases in a folded kagome lattice",
+      "doi": "10.1103/y1tt-xwmm",
+      "venue": "Physical Review B",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "doi:10.1103/cyhd-wn77",
+      "title": "Ferromagnetic resonance modes in trilayer artificial spin ices subject to interfacial Dzyaloshinskii-Moriya interaction",
+      "doi": "10.1103/cyhd-wn77",
+      "venue": "Physical Review B",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "doi:10.1103/sc6p-bd3r",
+      "title": "Magnetization processes and spin dynamics across field-induced phase transitions in the quasi-two-dimensional quantum magnet ${\\mathrm{Cu}}_{2}{(\\mathrm{OH})}_{3}\\mathrm{Br}$",
+      "doi": "10.1103/sc6p-bd3r",
+      "venue": "Physical Review B",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "doi:10.1103/2g33-l3y6",
+      "title": "Exact few-magnon Bethe scars of the nonintegrable alternating Heisenberg chain",
+      "doi": "10.1103/2g33-l3y6",
+      "venue": "Physical Review B",
+      "published": "2026-12-22",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "doi:10.1103/fr5j-c1lr",
+      "title": "Switching between antiferromagnetic and ferromagnetic skyrmions in two-dimensional magnets",
+      "doi": "10.1103/fr5j-c1lr",
+      "venue": "Physical Review B",
+      "published": "2026-12-22",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "doi:10.1088/1361-6633/aed2da",
+      "title": "Markovianity and heat production of ultrafast phonon excitations",
+      "doi": "10.1088/1361-6633/aed2da",
+      "venue": "Reports on Progress in Physics",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "title:polarizationandstackingcontrolchiralphononsinthevanderwaalsferroelectricnbocl2",
+      "title": "Polarization and stacking control chiral phonons in the van der Waals ferroelectric NbOCl$_2$",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-24",
+      "sent_at": "2026-12-24T13:20:34+00:00"
     }
   ]
 }
