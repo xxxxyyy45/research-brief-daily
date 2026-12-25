@@ -4257,6 +4257,114 @@
       "published": "2026-12-23",
       "brief_date": "2026-12-24",
       "sent_at": "2026-12-24T13:20:34+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/2/020717",
+      "title": "Operation-Resolved Ferroelectric Control of Magnon Currents in Multiferroic Altermagnets",
+      "doi": "10.1088/0256-307x/44/2/020717",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-12-25",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "doi:10.1088/0256-307x/44/2/020719",
+      "title": "Topological surface altermagnets in SSH-stacked magnetic layers",
+      "doi": "10.1088/0256-307x/44/2/020719",
+      "venue": "Chinese Physics Letters",
+      "published": "2026-12-25",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "title:neelvectorcontrolofelectricaltransportinaltermagneticmnte",
+      "title": "Neel-vector control of electrical transport in altermagnetic MnTe",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-24",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "title:ubiquitousdomainwallmagnetizationinaltermagnets",
+      "title": "Ubiquitous domain-wall magnetization in altermagnets",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-24",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "doi:10.1103/dyff-7y4z",
+      "title": "Antiferroelectriclike polarization reversal induced by ordered polar vortices",
+      "doi": "10.1103/dyff-7y4z",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-24",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "doi:10.1103/gxbs-t585",
+      "title": "Freestanding antiferromagnetic oxide membranes of a perovskite iridate",
+      "doi": "10.1103/gxbs-t585",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "doi:10.1103/6cbz-w37v",
+      "title": "Spin-reorientation-induced topological Hall and Nernst effects in a kagome magnet $\\mathrm{Tb}{({\\mathrm{Mn}}_{1−x}{\\mathrm{Cr}}_{x})}_{6}{\\mathrm{Sn}}_{6}, x≈0.4$",
+      "doi": "10.1103/6cbz-w37v",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "doi:10.1103/nzyx-bq1q",
+      "title": "Quantifying thermal and driven magnon populations with femtosecond noise correlation spectroscopy",
+      "doi": "10.1103/nzyx-bq1q",
+      "venue": "Physical Review Letters",
+      "published": "2026-12-24",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "doi:10.1103/63nr-kw84",
+      "title": "Inertia-driven nonlinear spin pumping effect",
+      "doi": "10.1103/63nr-kw84",
+      "venue": "Physical Review Letters",
+      "published": "2026-12-24",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "doi:10.1103/97p3-84lv",
+      "title": "Oscillation modes of skyrmion strings in a ferromagnetic film",
+      "doi": "10.1103/97p3-84lv",
+      "venue": "Physical Review B",
+      "published": "2026-12-23",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "doi:10.1002/adma.76222",
+      "title": "Intercalation‐Engineered Ferroelectric Nanocatalysts Enable Polarization‐Coupled Catalytic Dehydrogenation for Electrically Activated Local Tumor Therapy",
+      "doi": "10.1002/adma.76222",
+      "venue": "Advanced Materials",
+      "published": "2026-12-24",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
+    },
+    {
+      "id": "title:latticepreservingpolarizationrotationinin2se3underelectricfieldandinterlayersliding",
+      "title": "Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-24",
+      "brief_date": "2026-12-25",
+      "sent_at": "2026-12-25T13:08:50+00:00"
     }
   ]
 }
