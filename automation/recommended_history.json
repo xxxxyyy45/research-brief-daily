@@ -4527,6 +4527,78 @@
       "published": "2026-12-29",
       "brief_date": "2026-12-30",
       "sent_at": "2026-12-30T13:46:45+00:00"
+    },
+    {
+      "id": "title:firstprinciplesspinhamiltoniansfrommaximallylocalizedmagnonwannierfunctions",
+      "title": "First-Principles Spin Hamiltonians from Maximally Localized Magnon Wannier Functions",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-30",
+      "brief_date": "2026-12-31",
+      "sent_at": "2026-12-31T13:57:45+00:00"
+    },
+    {
+      "id": "title:competingspintorquesandcurrentpolaritycontrolleddeterministicswitchingofantiferromagnets",
+      "title": "Competing spin torques and current-polarity-controlled deterministic switching of antiferromagnets",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-30",
+      "brief_date": "2026-12-31",
+      "sent_at": "2026-12-31T13:57:45+00:00"
+    },
+    {
+      "id": "title:twistedantiferromagneticbilayersanidealplatformforoddparitymagnetism",
+      "title": "Twisted Antiferromagnetic Bilayers: An Ideal Platform for Odd-Parity Magnetism",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-30",
+      "brief_date": "2026-12-31",
+      "sent_at": "2026-12-31T13:57:45+00:00"
+    },
+    {
+      "id": "doi:10.1103/jc2r-psnv",
+      "title": "Sliding ferroelectric metal with nonrelativistic spin splitting in a two-dimensional ${\\mathrm{CrTe}}_{2}$ bilayer",
+      "doi": "10.1103/jc2r-psnv",
+      "venue": "Physical Review B",
+      "published": "2026-12-30",
+      "brief_date": "2026-12-31",
+      "sent_at": "2026-12-31T13:57:45+00:00"
+    },
+    {
+      "id": "doi:10.1103/72lt-zcwb",
+      "title": "Moiré-driven edge equilibration in fractional quantum anomalous Hall states",
+      "doi": "10.1103/72lt-zcwb",
+      "venue": "Physical Review B",
+      "published": "2026-12-30",
+      "brief_date": "2026-12-31",
+      "sent_at": "2026-12-31T13:57:45+00:00"
+    },
+    {
+      "id": "doi:10.1103/pvwy-pkdm",
+      "title": "Giant tunneling magnetoresistance and perpendicular magnetic anisotropy in magnetic tunnel junctions based on bipolar magnetic semiconductor VNbRuAl",
+      "doi": "10.1103/pvwy-pkdm",
+      "venue": "Physical Review Materials",
+      "published": "2026-12-30",
+      "brief_date": "2026-12-31",
+      "sent_at": "2026-12-31T13:57:45+00:00"
+    },
+    {
+      "id": "doi:10.1038/s41467-026-79076-6",
+      "title": "Deep strong light-matter coupling in 3D Kane fermions without Dicke criticality",
+      "doi": "10.1038/s41467-026-79076-6",
+      "venue": "Nature Communications",
+      "published": "2026-12-30",
+      "brief_date": "2026-12-31",
+      "sent_at": "2026-12-31T13:57:45+00:00"
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c11732",
+      "title": "Correction to “Phase-Engineered In2Se3 Ferroelectric P-N Junctions in Phototransistors for Ultra-Low Power and Multiscale Reservoir Computing”",
+      "doi": "10.1021/acsnano.6c11732",
+      "venue": "ACS Nano",
+      "published": "2026-12-31",
+      "brief_date": "2026-12-31",
+      "sent_at": "2026-12-31T13:57:45+00:00"
     }
   ]
 }
