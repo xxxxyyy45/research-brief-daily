@@ -4599,6 +4599,42 @@
       "published": "2026-12-31",
       "brief_date": "2026-12-31",
       "sent_at": "2026-12-31T13:57:45+00:00"
+    },
+    {
+      "id": "title:chiralmagnonsinaltermagneticcodopedfesb2",
+      "title": "Chiral magnons in altermagnetic Co-doped FeSb$_2$",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-31",
+      "brief_date": "2027-01-01",
+      "sent_at": "2027-01-01T14:33:28+00:00"
+    },
+    {
+      "id": "title:edhampyaparallelcomputingpackageofexactdiagonalizationwithapplicationstofractionaltopologicalorder",
+      "title": "EDHamPy: a parallel computing package of exact diagonalization with applications to fractional topological order",
+      "doi": "",
+      "venue": "arXiv",
+      "published": "2026-12-31",
+      "brief_date": "2027-01-01",
+      "sent_at": "2027-01-01T14:33:28+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.nanolett.6c04551",
+      "title": "Ferroelectric Switching of Single-Spin Negative Differential Resistance Enabled by Isolated State in α-In2Se3-Based van der Waals Heterojunctions",
+      "doi": "10.1021/acs.nanolett.6c04551",
+      "venue": "Nano Letters",
+      "published": "2027-01-01",
+      "brief_date": "2027-01-01",
+      "sent_at": "2027-01-01T14:33:28+00:00"
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c20818",
+      "title": "Interfacial Native Oxide Enables Direct Integration of Ultrathin Hf0.5Zr0.5O2 with <i>p</i> -Type WSe2 Ferroelectric Field-Effect Transistors",
+      "doi": "10.1021/acsnano.6c20818",
+      "venue": "ACS Nano",
+      "published": "2026-12-31",
+      "brief_date": "2027-01-01",
+      "sent_at": "2027-01-01T14:33:28+00:00"
     }
   ]
 }
